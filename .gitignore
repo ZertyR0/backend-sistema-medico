@@ -1,0 +1,96 @@
+# Sistema Médico - Backend API Django
+# Archivo .gitignore personalizado para el proyecto
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+staticfiles/
+media/
+
+# Migraciones (mantener estructura pero no archivos específicos)
+*/migrations/*.py
+!*/migrations/__init__.py
+
+# Entornos virtuales
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Sistema Operativo
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Archivos de configuración sensibles
+*.pem
+*.key
+secrets.json
+.env.local
+.env.production
+
+# Archivos específicos del proyecto
+my.cnf
+uploadData/
+logs/
+
+# Archivos temporales y respaldos
+*.bak
+*.backup
+*.tmp
+
+# Testing y Coverage
+.coverage
+.pytest_cache/
+htmlcov/
+.tox/
+.nox/
+
+# Documentación generada
+docs/_build/
+
+# Archivos de media grandes
+*.mp4
+*.tiff
+*.avi
+*.flv
+*.mov
+*.wmv
