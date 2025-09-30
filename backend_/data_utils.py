@@ -1,4 +1,4 @@
-from sistema_informacion_api.models import *
+from backend_.models import *
 import json
 import requests
 import datetime

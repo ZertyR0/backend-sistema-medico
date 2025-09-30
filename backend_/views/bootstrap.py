@@ -1,8 +1,8 @@
 from django.shortcuts import render
 from django.db.models import *
 from django.db import transaction
-from sistema_informacion_api.serializers import *
-from sistema_informacion_api.models import *
+from backend_.serializers import *
+from backend_.models import *
 from rest_framework.authentication import BasicAuthentication, SessionAuthentication, TokenAuthentication
 from rest_framework.generics import CreateAPIView, DestroyAPIView, UpdateAPIView
 from rest_framework import permissions
@@ -29,11 +29,11 @@ from django.template.loader import render_to_string
 import string
 import random
 import json
-from sistema_informacion_api.puentes.mail import MailsBridge
-from sistema_informacion_api.file_storage.factory import FileStorageFactory
+from backend_.puentes.mail import MailsBridge
+from backend_.file_storage.factory import FileStorageFactory
 from django.db import transaction
-from sistema_informacion_api.cypher_utils import CypherUtils
-from sistema_informacion_api.data_utils import DataUtils
+from backend_.cypher_utils import CypherUtils
+from backend_.data_utils import DataUtils
 
 class VersionView(generics.GenericAPIView):
 

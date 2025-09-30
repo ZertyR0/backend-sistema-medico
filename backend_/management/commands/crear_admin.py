@@ -1,6 +1,6 @@
 from django.core.management.base import BaseCommand
 from django.contrib.auth.models import User, Group
-from sistema_informacion_api.models import Administrador
+from backend_.models import Administrador
 from django.db import transaction
 
 class Command(BaseCommand):

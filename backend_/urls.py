@@ -15,9 +15,9 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
-from sistema_informacion_api.views import bootstrap
-from sistema_informacion_api.views import users
-from sistema_informacion_api.views import auth
+from backend_.views import bootstrap
+from backend_.views import users
+from backend_.views import auth
 
 urlpatterns = [
     # Version

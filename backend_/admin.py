@@ -1,5 +1,5 @@
 from django.contrib import admin
-from sistema_informacion_api.models import *
+from backend_.models import *
 
 @admin.register(Administrador)
 class AdministradorAdmin(admin.ModelAdmin):
